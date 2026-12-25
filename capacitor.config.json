@@ -1,0 +1,8 @@
+{
+  "appId": "com.ktzht.zhiguli2d",
+  "appName": "Жигули 2D",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never"
+  }
+}
